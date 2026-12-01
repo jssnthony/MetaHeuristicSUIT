@@ -110,7 +110,11 @@ aside,main{display:flex;flex-direction:column;gap:1rem;min-height:0;min-width:0}
 .tip.x{display:none}
 /* adaptativo */
 @media (max-height:640px){.ttl p,.chips{display:none}.ttl h1{font-size:3.4rem}}
-@media (max-width:1100px){#app{grid-template-columns:15rem minmax(0,1fr) 19rem;gap:.8rem;padding:.8rem}.pc small,.sec{display:none}.mi small{display:none}}
+@media (max-width:1100px){
+ #app{grid-template-columns:15rem minmax(0,1fr) 19rem;gap:.8rem;padding:.8rem}
+ .pc small,.sec{display:none}
+ .mi small{display:none}
+}
 @media (max-width:820px){
  #app{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto}
  .left{flex-direction:row;order:3}.brand,.log,.right .me,.right .ms,.right .tip,.hd .sec{display:none}

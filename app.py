@@ -12,10 +12,6 @@ socketio = SocketIO(app, cors_allowed_origins="*")
 def index():
     return render_template('index.html')
 
-@app.route('/aeris')
-def aeris():
-    return render_template('aeris.html')
-
 @socketio.on('map_resize')
 def handle_map_resize(data):
     width = data.get('width', 800)
