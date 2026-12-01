@@ -1,0 +1,12 @@
+.table-row-info-attributes{
+    display: flex;
+}
+
+.table-row-info-attributes .table-column-info-attributes{
+    flex-wrap: wrap;
+    padding-left: 10px;
+}
+
+.table-column-info-attributes-name{
+    font-weight: 600;
+}

@@ -1,0 +1,95 @@
+.setup-form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background-color: #fdfdfd;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.setup-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.setup-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+    color: #555;
+}
+
+.setup-form input,
+.setup-form select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 4px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border 0.3s ease;
+}
+
+.setup-form input:focus,
+.setup-form select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.setup-form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.setup-form button:hover {
+    background-color: #0056b3;
+}
+
+#dimensionsButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+#dimensionsButtons button {
+    flex: 1;
+    padding: 6px 10px;
+    background-color: #eaeaea;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 14px;
+    color: black;
+}
+
+#dimensionsButtons input {
+    flex: 1;
+    padding: 6px 10px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 14px;
+    color: black;
+    margin-top: 19px;
+    height: 32px;
+}
+
+#dimensionsButtons button:hover {
+    background-color: #d0d0d0;
+}

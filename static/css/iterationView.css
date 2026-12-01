@@ -1,0 +1,59 @@
+.iteration-panel {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background-color: #fdfdfd;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  .iteration-panel label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  
+  .iteration-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+  }
+  
+  .iteration-card {
+    width: 250px;
+    height: 250px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .iteration-card:hover {
+    background-color: #c0c0c0;
+    transform: scale(1.03);
+  }
+  
+  .iteration-card.selected {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .iteration-card h4 {
+    margin-top: 0px;
+    max-height: 60px;
+    object-fit: contain;
+  }
+
+  .iteration-card img {
+    max-height: 100px;
+    object-fit: contain;
+  }
+  

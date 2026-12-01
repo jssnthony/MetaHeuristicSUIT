@@ -1,0 +1,87 @@
+body.day-mode {
+    background-color: #ededed;
+    color: #333;
+}
+
+body.night-mode {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+
+
+body.day-mode .header {
+    background-color: #f8f8f8;
+    color: rgb(132, 131, 131);
+}
+
+body.night-mode .header {
+    background-color: #222;
+    color: rgb(220, 220, 220);
+}
+
+
+
+
+body.day-mode .sidebar-left,
+body.day-mode .sidebar-right {
+    background-color: #b5c1e4;
+    border-color: #f1ebfd;
+}
+
+body.night-mode .sidebar-left,
+body.night-mode .sidebar-right {
+    background-color: #2d2d2d;
+    border-color: #444444;
+}
+
+body.day-mode .sidebar-left button {
+    background-color: #b5c1e4;
+    color: white;
+}
+
+body.day-mode .sidebar-left button.active {
+    background-color: #8690af;
+    color: white;
+}
+
+body.night-mode .sidebar-left button.active {
+    background-color: #8690af;
+    color: white;
+}
+
+body.day-mode .sidebar-left button:hover {
+    background-color: #6c88a6;
+}
+body.night-mode .sidebar-left button:hover {
+    background-color: #6c88a6;
+}
+
+
+body.day-mode .main-content,
+body.day-mode .panel {
+    background-color: #fff8ef;
+}
+
+body.night-mode .main-content,
+body.night-mode .panel {
+    background-color: #2a2a2a;
+}
+
+
+
+.theme-toggle {
+    margin-left: auto;
+    margin-right: 20px;
+    padding: 8px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    color: rgb(132, 131, 131);
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background-color: #bdd9f7;
+    color: black;
+}

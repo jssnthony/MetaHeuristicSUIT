@@ -1,0 +1,75 @@
+body{
+    font-family: 'poppins';
+    margin: 0px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-areas: 
+        "header header header"
+        "sidebar-left main sidebar-right";
+    grid-template-columns: 200px 1fr 250px;
+    grid-template-rows: 60px auto;
+    height: 100vh;
+    gap: 10px;
+}
+
+.header {
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .header .title{
+        position: absolute;
+    }
+
+.sidebar-left {
+    grid-area: sidebar-left;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.sidebar-left button {
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.main-content {
+    grid-area: main;
+    padding: 20px;
+    background-color: #fff8ef;
+}
+
+.sidebar-right {
+    grid-area: sidebar-right;
+    background-color: #8ccbd6;
+    padding: 10px;
+    border-left: 2px solid #5974b8;
+}
+
+.panel {
+    background-color: #fff8ef;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#update-execution-button{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
