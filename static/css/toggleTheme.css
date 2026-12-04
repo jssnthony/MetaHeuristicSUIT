@@ -1,10 +1,7 @@
 :root {
-    --day-background-color: #efe2cf;
-    --day-text-color: #4a2c1d;
-    --day-button-background-color: #e0a526;
-    --night-background-color: #172d4d;
-    --night-text-color: #f4f1ea;
-    --night-button-background-color: #b58a45;
+    --day-background-color: #172d4d;
+    --day-text-color: #f4f1ea;
+    --day-button-background-color: #b58a45;
 }
 
 
@@ -72,18 +69,10 @@ body.night-mode .sidebar-left button:hover {
     background-color: var(--night-button-background-color);
 }
 
-
-body.day-mode .main-content,
-body.day-mode .panel {
-    background-color: #fff8ef;
-}
-
 body.night-mode .main-content,
 body.night-mode .panel {
     background-color: #2a2a2a;
 }
-
-
 
 .theme-toggle {
     margin-left: auto;

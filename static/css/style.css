@@ -8,10 +8,9 @@ body{
     grid-template-areas: 
         "header header header"
         "sidebar-left main sidebar-right";
-    grid-template-columns: 200px 1fr 250px;
+    grid-template-columns: 200px 1fr 500px;
     grid-template-rows: 60px auto;
-    height: 100vh;
-    gap: 10px;
+    gap: 10px 0px;
 }
 
 .header {
@@ -52,6 +51,11 @@ body{
     margin-top: 10px;
 }
 
+.sidebar-left{
+    margin-top: 45px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
 
 .sidebar-left {
     grid-area: sidebar-left;
@@ -72,18 +76,14 @@ body{
 .main-content {
     grid-area: main;
     padding: 20px;
-    background-color: #fff8ef;
 }
 
 .sidebar-right {
     grid-area: sidebar-right;
-    background-color: #8ccbd6;
     padding: 10px;
-    border-left: 2px solid #5974b8;
 }
 
 .panel {
-    background-color: #fff8ef;
     padding: 10px;
     border-radius: 5px;
     border: 1px solid #ccc;
