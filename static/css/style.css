@@ -14,7 +14,6 @@ body{
   height: 100vh;
 }
 
-
 .header {
     grid-area: header;
     display: flex;
@@ -78,17 +77,6 @@ body{
 .main-content {
     grid-area: main;
     padding: 20px;
-}
-
-.sidebar-right {
-    grid-area: sidebar-right;
-    padding: 10px;
-}
-
-.panel {
-    padding: 10px;
-    border-radius: 5px;
-    border: 1px solid #ccc;
 }
 
 #update-execution-button{

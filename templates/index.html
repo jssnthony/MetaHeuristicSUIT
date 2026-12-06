@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="/static/css/bechmarkFunctionsView.css">
     <link rel="stylesheet" href="/static/css/algorithmView.css">
     <link rel="stylesheet" href="/static/css/resultsView.css">
+    <link rel="stylesheet" href="/static/css/homeMatrix.css">
 </head>
     <body>
 
@@ -45,9 +46,16 @@
             <main class="main-content">
 
                 <!-- VIEW HOME -->
+                
                 <div id="view-home">
-                    <h1>HOME</h1>
-                </div> 
+                    <div id="hm-wrap">
+                        <div id="hm-label"></div>
+                        <div id="hm-bracket-l"></div>
+                        <div id="hm-matrix"></div>
+                        <div id="hm-bracket-r"></div>
+                    </div>
+                </div>
+                
                 <!-- END VIEW HOME -->
 
                 <!-- VIEW ATTRIBUTES -->
@@ -55,17 +63,7 @@
                     <h1>ATTRIBUTES</h1>
                     <div id="view-attributes-form">
                         <div class="setup-form">
-                            <h2>Attributes For Harmony Search Algorithm</h2>
-                        
-                            <label>Dimensions:</label>
-                            <div id="dimensionsButtons">
-                                <button data-value="1">1</button>
-                                <button data-value="2">2</button>
-                                <button data-value="4">4</button>
-                                <button data-value="10">10</button>
-                                <button data-value="20">20</button>
-                                <input type="number" placeholder="Pick" id="attributes-form-dimensions" name="dimensions" value="" min="1">
-                            </div>
+                            
                         
                             <label>HMS(Harmony Memory Size):</label>
                             <input type="number" id="attributes-form-harmony-memory-size" placeholder="Original used 20 "><br>
@@ -223,37 +221,48 @@
             <!-- Summary Panel -->
             <aside class="sidebar-right">
                 <div class="panel">
-                    <h3>Summary</h3>
+                    <h3 class="title">Summary</h3>
                     <hr/>
-                    <div class="table-info-attributes">
-                        <div class="table-row-info-attributes">
-                            <div class="table-column-info-attributes table-column-info-attributes-name"> Dimensions: </div>
-                            <div class="table-column-info-attributes" id="info-attributes-dimensions"> ⚠️ </div>
+                    <div class="table">
+                        <div class="row">
+                            <h3 class="section-description">Attributes For Harmony Search Algorithm</h3>
+                            
+                            <label>Dimensions:</label>
+                            <div class="dimension-buttons" id="dimensionsButtons">
+                                <button data-value="1">1</button>
+                                <button data-value="2">2</button>
+                                <button data-value="4">4</button>
+                                <button data-value="10" class="selected">10</button>
+                                <button data-value="20">20</button>
+                                
+                                <input type="text" placeholder="Pick" id="attributes-form-dimensions" name="dimensions" value="">
+                                <i class="bi bi-pencil"></i>
+                            </div>
                         </div>
                         
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> HMS: </div>
                             <div class="table-column-info-attributes" id="info-attributes-harmony-memory-size"> ⚠️ </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Acceptance Rate: </div>
                             <div class="table-column-info-attributes" id="info-attributes-acceptance-rate"> ⚠️ </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Adjustment Rate: </div>
                             <div class="table-column-info-attributes" id="info-attributes-adjustment-rate"> ⚠️ </div>
                         </div>
                         <hr />
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Benchmark function </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes" id="info-attributes-benchmark-function"> ⚠️ </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Search Range: </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <table>
                                 <tr>
                                     <td><div id="info-attributes-search-range-min">⚠️</div></td>
@@ -263,23 +272,23 @@
                             </table>                  
                         </div>
                         <hr />
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Algorithm option: </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes" id="info-attributes-algorithm-selected"> ⚠️ </div>
                         </div>
                         <hr />
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Iterations: </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes" id="info-attributes-iterations"> ⚠️ </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes table-column-info-attributes-name"> Test Runs: </div>
                         </div>
-                        <div class="table-row-info-attributes">
+                        <div class="row">
                             <div class="table-column-info-attributes" id="info-attributes-tests-runs"> ⚠️ </div>
                         </div>
                     </div>
@@ -292,6 +301,7 @@
         </div>
         
     </body>
+    
     <script src="/static/js/algorithm/benchmarkFunctions.js"></script>
     <script src="/static/js/algorithm/generationFunctions.js"></script>
     <script src="/static/js/parameters/wizzardParameters.js"></script>
@@ -309,4 +319,5 @@
     <script src="/static/js/algorithm/HS_with_potenciometer.js"></script>
     <script src="/static/js/algorithm/octavesReductorHSTechnique.js"></script>
     <script src="/static/js/init.js"></script>
+    <script src="/static/js/homeMatrix.js"></script>
 </html>

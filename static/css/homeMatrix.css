@@ -1,0 +1,47 @@
+#hm-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    position: relative;
+}
+
+#hm-label {
+    font-size: 1.2rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-bottom: 18px;
+}
+
+#hm-matrix {
+    display: grid;
+    gap: 6px 22px;
+    font-variant-numeric: tabular-nums;
+    padding: 0 24px;
+    border-left: 1px solid rgba(244, 241, 234, 0.35);
+    border-right: 1px solid rgba(244, 241, 234, 0.35);
+    border-radius: 6px;
+}
+
+.hm-cell {
+    font-size: 0.8rem;
+    font-weight: 200;
+    text-align: right;
+    color: var(--day-text-color);
+    opacity: 0.35;
+    transition: color 0.4s ease, opacity 0.4s ease;
+}
+
+.hm-cell.active {
+    color: var(--day-button-background-color);
+    opacity: 1;
+    transition: none;
+}
+
+.hm-dots {
+    grid-column: 1 / -1;
+    text-align: center;
+    opacity: 0.3;
+    letter-spacing: 0.4em;
+}

@@ -1,12 +1,65 @@
-.table-row-info-attributes{
+.sidebar-right {
+    grid-area: sidebar-right;
+    padding: 10px;
+}
+
+    .sidebar-right .panel {
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+        .sidebar-right .panel .title {
+            text-align: center;
+            text-transform: uppercase;
+            opacity: 0.5;
+        }
+
+    .sidebar-right .section-description{
+        font-size: 0.8rem;
+        font-weight: 200;
+        color: var(--day-text-color);
+        opacity: 0.35;
+    }
+
+
+.dimension-buttons {
     display: flex;
-}
-
-.table-row-info-attributes .table-column-info-attributes{
     flex-wrap: wrap;
-    padding-left: 10px;
+    gap: 8px;
+    margin-top: 4px;
+    margin-bottom: 8px;
 }
 
-.table-column-info-attributes-name{
-    font-weight: 600;
+.sidebar-right .dimension-buttons button {
+    padding: 0px 20px;
+    background-color: #eaeaea;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 14px;
+    color: black;
+}
+    .sidebar-right .dimension-buttons .selected {
+        background-color: var(--day-button-background-color);
+        color: white;
+    }
+
+
+.sidebar-right .dimension-buttons input {
+    padding: 0px 20px;
+    background-color: #ffffff24;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 14px;
+    color: #f4f1ea;
+    width: 25px;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.sidebar-right button:hover {
+    background-color: #d0d0d0;
 }

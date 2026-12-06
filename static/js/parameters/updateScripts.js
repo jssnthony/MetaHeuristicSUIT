@@ -1,7 +1,6 @@
 function updateDimensions(value){
     hsInputParameters_dimensions = parseInt(value);
     document.getElementById(attributesFormElement_dimensions).value = hsInputParameters_dimensions;
-    document.getElementById(attributesInfoElement_dimensions).innerHTML = hsInputParameters_dimensions;
 }
 
 function updateHarmonyMemorySize(value){
