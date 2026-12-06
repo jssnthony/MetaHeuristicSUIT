@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="/static/css/formStyle.css">
     <link rel="stylesheet" href="/static/css/summaryView.css">
     <link rel="stylesheet" href="/static/css/bechmarkFunctionsView.css">
-    <link rel="stylesheet" href="/static/css/algorithmView.css">
     <link rel="stylesheet" href="/static/css/resultsView.css">
     <link rel="stylesheet" href="/static/css/homeMatrix.css">
 </head>
@@ -33,11 +32,34 @@
                 <hr />
                 <div id="btn-wizzard-benchmark-functions"><h3>Benchmark Function</h3></div>
                 <hr />
-                <div id="btn-wizzard-algorithm"><h3>Algorithm</h3></div>
-                <hr />
                 <div id="btn-wizzard-iterations"><h3>Iterations</h3></div>
                 <hr />
                 <div id="btn-wizzard-results"><h3>Results</h3></div>
+                <h1>ALGORITHM</h1>
+                    <div id="algorithmPanel" class="algorithm-panel">
+                        <div class="algorithm-buttons">
+                          <div class="algorithm-card" data-func="HS Original">
+                            <h4>Harmony Search (HS)</h4>
+                            <img src="/static/assets/images/algorithms/hm(original).png" alt="HMS" />
+                            <p>(Original)</p>
+                          </div>
+                          <div class="algorithm-card" data-func="Equilizer Harmony Search">
+                            <h4>Equalizer Harmony Search (EHS)</h4>
+                            <img src="/static/assets/images/algorithms/frequency.png" alt="frequency" />
+                            <p>Divides solutions into high, mid, and low frequencies to balance exploration and exploitation.</p>
+                          </div>
+                          <div class="algorithm-card" data-func="HS Intensity Controller">
+                            <h4>HS Intensity Controller (HSIC)</h4>
+                            <img src="/static/assets/images/algorithms/intensity.jpg" alt="frequency" />
+                            <p>Harmony generation with intensity control via potentiometer.</p>
+                          </div>
+                          <div class="algorithm-card" data-func="Octaves Reductor HS Technique">
+                            <h4>Octaves Reductor HS Technique</h4>
+                            <img src="/static/assets/images/algorithms/octaves.png" alt="octaves" />
+                            <p>Octaves Reductor HS Technique.</p>
+                          </div>
+                        </div>
+                      </div>
                 <hr />
             </aside>
             <!-- END Wizzard Panel -->
@@ -140,38 +162,6 @@
                 </div>
 
                 <!--END VIEW BENCHMARK FUNCTIONS-->
-
-                <!-- VIEW ALGORITHM -->
-
-                <div id="view-algorithm">
-                    <h1>ALGORITHM</h1>
-                    <div id="algorithmPanel" class="algorithm-panel">
-                        <div class="algorithm-buttons">
-                          <div class="algorithm-card" data-func="HS Original">
-                            <h4>Harmony Search (HS)</h4>
-                            <img src="/static/assets/images/algorithms/hm(original).png" alt="HMS" />
-                            <p>(Original)</p>
-                          </div>
-                          <div class="algorithm-card" data-func="Equilizer Harmony Search">
-                            <h4>Equalizer Harmony Search (EHS)</h4>
-                            <img src="/static/assets/images/algorithms/frequency.png" alt="frequency" />
-                            <p>Divides solutions into high, mid, and low frequencies to balance exploration and exploitation.</p>
-                          </div>
-                          <div class="algorithm-card" data-func="HS Intensity Controller">
-                            <h4>HS Intensity Controller (HSIC)</h4>
-                            <img src="/static/assets/images/algorithms/intensity.jpg" alt="frequency" />
-                            <p>Harmony generation with intensity control via potentiometer.</p>
-                          </div>
-                          <div class="algorithm-card" data-func="Octaves Reductor HS Technique">
-                            <h4>Octaves Reductor HS Technique</h4>
-                            <img src="/static/assets/images/algorithms/octaves.png" alt="octaves" />
-                            <p>Octaves Reductor HS Technique.</p>
-                          </div>
-                        </div>
-                      </div>
-                </div>
-                
-                <!--END VIEW ALGORITHM-->
 
                 <!-- VIEW ITERATIONS -->
 
@@ -300,7 +290,6 @@
     <script src="/static/js/setup.js"></script>
     <script src="/static/js/parameters/updateScripts.js"></script>
     <script src="/static/js/parameters/DOMActions.js"></script>
-    <script src="/static/js/ui/uiWizzard.js"></script>
     <script src="/static/js/main.js"></script>
     <script src="/static/js/ui/InnertHTMLForResults.js"></script>
     <script src="/static/js/launchers/ui-exec.js"></script>
