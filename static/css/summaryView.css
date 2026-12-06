@@ -30,7 +30,7 @@
     margin-bottom: 8px;
 }
 
-.sidebar-right .dimension-buttons button {
+.sidebar-right button {
     padding: 0px 20px;
     background-color: #eaeaea;
     border: 1px solid #ccc;
@@ -40,13 +40,13 @@
     font-size: 14px;
     color: black;
 }
-    .sidebar-right .dimension-buttons .selected {
+    .sidebar-right .selected {
         background-color: var(--day-button-background-color);
         color: white;
     }
 
 
-.sidebar-right .dimension-buttons input {
+.sidebar-right input {
     padding: 0px 20px;
     background-color: #ffffff24;
     border: 1px solid #ccc;

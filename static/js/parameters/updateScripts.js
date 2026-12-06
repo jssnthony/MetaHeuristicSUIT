@@ -5,17 +5,14 @@ function updateDimensions(value){
 
 function updateHarmonyMemorySize(value){
     hsInputParameters_harmonyMemorySize = parseInt(value);
-    document.getElementById(attributesInfoElement_harmonyMemorySize).innerHTML = hsInputParameters_harmonyMemorySize;
 }
 
 function updateAcceptanceRate(value){
-    hsInputParameters_acceptanceRate = parseFloat(value);
-    document.getElementById(attributesInfoElement_acceptanceRate).innerHTML = value;
+    hsInputParameters_acceptanceRate = parseFloat(value);    
 }
 
 function updateAdjustmentRate(value){
     hsInputParameters_adjustmentRate = parseFloat(value);
-    document.getElementById(attributesInfoElement_adjustmentRate).innerHTML = value;
 }
 
 function updateBenchmarkFunction(value){
