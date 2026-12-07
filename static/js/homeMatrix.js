@@ -65,8 +65,5 @@
         }
         step();
     }
-
-    document.getElementById('update-attributes-button')
-        .addEventListener('click', render);
     render();
 })();

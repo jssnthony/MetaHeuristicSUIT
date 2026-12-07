@@ -28,15 +28,6 @@ document.getElementById(attributesFormElement_adjustmentRate).addEventListener(A
     updateAdjustmentRate(event.target.value);
 });
 
-//----------------    UPDATE Attributes BUTTON   -------------------
-
-document.getElementById(updateAttributesButton).addEventListener(ACTION_CLICK_ELEMENT, function(){
-    updateDimensions(document.getElementById(attributesFormElement_dimensions).value);
-    updateHarmonyMemorySize(document.getElementById(attributesFormElement_harmonyMemorySize).value);
-    updateAcceptanceRate(document.getElementById(attributesFormElement_acceptanceRate).value);
-    updateAdjustmentRate(document.getElementById(attributesFormElement_adjustmentRate).value);
-});
-
 //-----------------    BENCHMARK FUNCTIONS
 
 document.querySelectorAll('.benchmark-card').forEach(card => {

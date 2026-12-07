@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="/static/css/toggleTheme.css">
     <link rel="stylesheet" href="/static/css/formStyle.css">
     <link rel="stylesheet" href="/static/css/summaryView.css">
-    <link rel="stylesheet" href="/static/css/bechmarkFunctionsView.css">
     <link rel="stylesheet" href="/static/css/resultsView.css">
     <link rel="stylesheet" href="/static/css/homeMatrix.css">
 </head>
@@ -70,89 +69,6 @@
                 </div>
                 
                 <!-- END VIEW HOME -->
-
-                <!-- VIEW ATTRIBUTES -->
-                <div id="view-attributes">
-                    <h1>ATTRIBUTES</h1>
-                    <div id="view-attributes-form">
-                        <div class="setup-form">
-                            
-                        
-                            
-                        
-                            <button id="update-attributes-button">Update Attributes</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!--END VIEW ATTRIBUTES-->
-
-                <!-- VIEW BENCHMARK FUNCTIONS -->
-
-                <div id="view-benchmark-functions">
-                    <h1>BENCHMARK FUNCTIONS</h1>
-                    <div id="benchmarkPanel" class="benchmark-panel">
-                        <div class="benchmark-buttons">
-                          <div class="benchmark-card" data-func="sphere" data-range="-10 to 10">
-                            <h4>Sphere</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/sphere.png" alt="Sphere" />
-                            <p>-10 ← 🔍 → 10</p>
-                          </div>
-                          <div class="benchmark-card" data-func="schwefel" data-range="-10 to 10">
-                            <h4>Schwefel</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/schwefel.png" alt="Schwefel" />
-                            <p>-10 ← 🔍 → 10</p>
-                          </div>
-                          <div class="benchmark-card" data-func="rosenbrock" data-range="-2.048 to 2.048">
-                            <h4>Rosenbrock</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/rosenbrock.png" alt="Rosenbrock" />
-                            <p>-2.048 ← 🔍 → 2.048</p>
-                          </div>
-                          <div class="benchmark-card" data-func="step" data-range="-30 to 30">
-                            <h4>Step</h4>
-                            <img src="/static/assets/images/sphere.png" alt="Step" />
-                            <p>-30 ← 🔍 → 30</p>
-                          </div>
-                          <div class="benchmark-card" data-func="quarticWithNoise" data-range="-1.28 to 1.28">
-                            <h4>Quartic + Noise</h4>
-                            <img src="/static/assets/images/sphere.png" alt="Quartic with Noise" />
-                            <p>-1.28 ← 🔍 → 1.28</p>
-                          </div>
-                          <div class="benchmark-card" data-func="schwefel226" data-range="-500 to 500">
-                            <h4>Schwefel 2.26</h4>
-                            <img src="/static/assets/images/sphere.png" alt="Schwefel 2.26" />
-                            <p>-500 ← 🔍 → 500</p>
-                          </div>
-                          <div class="benchmark-card" data-func="rastrigin" data-range="-5.12 to 5.12">
-                            <h4>Rastrigin</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/rastrigin.png" alt="Rastrigin" />
-                            <p>-5.12 ← 🔍 → 5.12</p>
-                          </div>
-                          <div class="benchmark-card" data-func="ackley" data-range="-32 to 32">
-                            <h4>Ackley</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/ackley.png" alt="Ackley" />
-                            <p>-32 ← 🔍 → 32</p>
-                          </div>
-                          <div class="benchmark-card" data-func="griewank" data-range="-600 to 600">
-                            <h4>Griewank</h4>
-                            <img src="/static/assets/images/benchmarkFunctionRenders/griewank.png" alt="Griewank" />
-                            <p>-600 ← 🔍 → 600</p>
-                          </div>
-                          <div class="benchmark-card" data-func="penalized1" data-range="-50 to 50">
-                            <h4>Penalized 1</h4>
-                            <img src="/static/assets/images/sphere.png" alt="Penalized 1" />
-                            <p>-50 ← 🔍 → 50</p>
-                          </div>
-                          <div class="benchmark-card" data-func="penalized2" data-range="-50 to 50">
-                            <h4>Penalized 2</h4>
-                            <img src="/static/assets/images/sphere.png" alt="Penalized 2" />
-                            <p>-50 ← 🔍 → 50</p>
-                          </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!--END VIEW BENCHMARK FUNCTIONS-->
 
                 <!-- VIEW ITERATIONS -->
 
@@ -227,7 +143,55 @@
                         </div>
                         <hr />
                         <div class="row">
-                            <div class="table-column-info-attributes table-column-info-attributes-name"> Benchmark function </div>
+                            <h3 class="section-description"> Benchmark functions </h3>
+                            <div class="benchmark-function-buttons">
+                                <div class="benchmark-buttons">
+                                    <div class="benchmark-card selected" data-func="sphere" data-range="-10 to 10">
+                                        <div>Sphere</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/sphere.png" alt="Sphere" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="schwefel" data-range="-10 to 10">
+                                        <div>Schwefel</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/schwefel.png" alt="Schwefel" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="rosenbrock" data-range="-2.048 to 2.048">
+                                        <div>Rosenbrock</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/rosenbrock.png" alt="Rosenbrock" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="step" data-range="-30 to 30">
+                                        <div>Step</div>
+                                        <img src="/static/assets/images/sphere.png" alt="Step" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="quarticWithNoise" data-range="-1.28 to 1.28">
+                                        <div>Qu + Noise</div>
+                                        <img src="/static/assets/images/sphere.png" alt="Quartic with Noise" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="schwefel226" data-range="-500 to 500">
+                                        <div>Schw 2.26</div>
+                                        <img src="/static/assets/images/sphere.png" alt="Schwefel 2.26" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="rastrigin" data-range="-5.12 to 5.12">
+                                        <div>Rastrigin</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/rastrigin.png" alt="Rastrigin" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="ackley" data-range="-32 to 32">
+                                        <div>Ackley</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/ackley.png" alt="Ackley" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="griewank" data-range="-600 to 600">
+                                        <div>Griewank</div>
+                                        <img src="/static/assets/images/benchmarkFunctionRenders/griewank.png" alt="Griewank" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="penalized1" data-range="-50 to 50">
+                                        <div>Penalized 1</div>
+                                        <img src="/static/assets/images/sphere.png" alt="Penalized 1" />
+                                    </div>
+                                    <div class="benchmark-card" data-func="penalized2" data-range="-50 to 50">
+                                        <div>Penalized 2</div>
+                                        <img src="/static/assets/images/sphere.png" alt="Penalized 2" />
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <div class="row">
                             <div class="table-column-info-attributes" id="info-attributes-benchmark-function"> ⚠️ </div>
