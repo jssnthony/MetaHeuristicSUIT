@@ -47,7 +47,8 @@
 
 
 .sidebar-right input {
-    padding: 0px 20px;
+    padding: 0px 10px;
+    width: 50px;
     background-color: #ffffff24;
     border: 1px solid #ccc;
     border-radius: 6px;
@@ -55,7 +56,7 @@
     transition: background-color 0.3s;
     font-size: 14px;
     color: #f4f1ea;
-    width: 25px;
+    text-align: center;
     -moz-appearance: textfield;
     appearance: textfield;
 }
