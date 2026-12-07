@@ -1,0 +1,12 @@
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\bin\Debug\net10.0\Helpers.deps.json
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\bin\Debug\net10.0\Helpers.dll
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\bin\Debug\net10.0\Helpers.pdb
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.AssemblyInfoInputs.cache
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.AssemblyInfo.cs
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.csproj.CoreCompileInputs.cache
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.sourcelink.json
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.dll
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\refint\Helpers.dll
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\Helpers.pdb
+D:\Workspace\HarmonySearchEvaluationEnvironment\DotnetApp\Helpers\obj\Debug\net10.0\ref\Helpers.dll

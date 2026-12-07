@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Algorithm/Algorithm.csproj" Id="3beb3605-4ccf-48ad-8224-4081282b231a" />
+  <Project Path="../Helpers/Helpers.csproj" Id="b2e86238-19ec-428d-8a97-427d6845ab91" />
+  <Project Path="../Models/Models.csproj" />
+  <Project Path="Executable.csproj" />
+</Solution>
