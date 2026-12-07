@@ -17,7 +17,6 @@ function updateAdjustmentRate(value){
 
 function updateBenchmarkFunction(value){
     hsInputParameters_bechmarkFunction = value;
-    document.getElementById(attributesInfoElement_benchmarkFunction).innerHTML = value;
 }
 
 function updateSearchRange(valueMin, valueMax){
