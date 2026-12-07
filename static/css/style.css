@@ -78,16 +78,3 @@ body{
     grid-area: main;
     padding: 20px;
 }
-
-#update-execution-button{
-    margin-top: 20px;
-    width: 100%;
-    padding: 10px;
-    background-color: #007bff;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}

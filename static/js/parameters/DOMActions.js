@@ -59,9 +59,9 @@ document.querySelectorAll('.algorithm-card').forEach(card => {
 
 
   //----------------    UPDATE Iterations BUTTON   -------------------
-
+/*
 document.getElementById(updateIterationsButton).addEventListener(ACTION_CLICK_ELEMENT, function(){
     updateIterationsNumber(document.getElementById(iterationsFormIterations).value);
     updateTestRunsNumber(document.getElementById(iterationsFormTestsRuns).value);
-});
+});*/
 

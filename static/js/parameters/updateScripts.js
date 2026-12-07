@@ -28,15 +28,12 @@ function updateSearchRange(valueMin, valueMax){
 
 function updateAlgorithmSelected(value){
     hsInputParamteres_algorithmSelected = value;
-    document.getElementById(attributesInfoElement_algorithmSelected).innerHTML = value;
 }
 
 function updateIterationsNumber(value){
     hsInputParameters_iterations = value;
-    document.getElementById(attributesInfoElement_iterations).innerHTML = value;
 }
 
 function updateTestRunsNumber(value){
     hsInputParameters_testsRuns = value;
-    document.getElementById(attributesInfoElement_testsRuns).innerHTML = value;
 }

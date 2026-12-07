@@ -70,27 +70,6 @@
                 
                 <!-- END VIEW HOME -->
 
-                <!-- VIEW ITERATIONS -->
-
-                <div id="view-iterations">
-                    <h1>ITERATIONS</h1>
-                    <div id="view-execution-form">
-                        <div class="setup-form">
-                            <h2>Execution Settings</h2>
-                
-                            <label>Iterations:</label>
-                            <input type="number" id="iterations-form-iterations" placeholder="e.g., 300" min="1"><br>
-                
-                            <label>Test Runs:</label>
-                            <input type="number" id="iterations-form-tests-runs" placeholder="e.g., 30" min="1"><br>
-                            
-                            <button id="update-iterations-button">Update Attributes</button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!--END VIEW ITERATIONS-->
-
                 <!-- VIEW RESULTS -->
 
                 <div id="view-results">
@@ -206,28 +185,20 @@
                         </div>
                         <hr />
                         <div class="row">
-                            <div class="table-column-info-attributes table-column-info-attributes-name"> Algorithm option: </div>
-                        </div>
-                        <div class="row">
-                            <div class="table-column-info-attributes" id="info-attributes-algorithm-selected"> ⚠️ </div>
-                        </div>
-                        <hr />
-                        <div class="row">
-                            <div class="table-column-info-attributes table-column-info-attributes-name"> Iterations: </div>
-                        </div>
-                        <div class="row">
-                            <div class="table-column-info-attributes" id="info-attributes-iterations"> ⚠️ </div>
-                        </div>
-                        <div class="row">
-                            <div class="table-column-info-attributes table-column-info-attributes-name"> Test Runs: </div>
-                        </div>
-                        <div class="row">
-                            <div class="table-column-info-attributes" id="info-attributes-tests-runs"> ⚠️ </div>
+                            <div class="execution-section">
+                                <div class="button-section">
+                                    <button id="update-execution-button">Start Execution</button>
+                                </div>
+                                <div class="execution-times-section">
+                                    <div class="table-column-info-attributes table-column-info-attributes-name"> Iterations: </div>
+                                    <input type="text" id="iterations-form-iterations" />
+                                    <div class="table-column-info-attributes table-column-info-attributes-name"> Test Runs: </div>
+                                    <input type="text" id="iterations-form-tests-runs" />
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-
-                <button id="update-execution-button">Start Execution</button>
             </aside>
             <!-- END Summary Panel-->
 
